@@ -45,8 +45,3 @@ Browse the files in this GitHub repository. The /src folder contains the Python 
     ├── pyproject.toml
     ├── uv.lock
     └── README.md
-
-- Notebooks are for exploration and learning.
-- sql/arizona folder contains sql scripts discussed in the lectures.
-- Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
-- The database runs in a separate PostGIS container using Docker.
